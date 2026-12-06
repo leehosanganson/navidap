@@ -1,0 +1,14 @@
+/navidap
+/navidap.exe
+.env
+.env.*
+!.env.example
+*.test
+coverage.out
+coverage/
+/config.json
+/config.local.json
+**/.navidap.json
+**/.navidap.lock/
+**/.navidap-*.tmp
+.DS_Store
